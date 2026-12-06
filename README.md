@@ -1,5 +1,13 @@
 # Kimia Farma Performance Analytics (2020–2023)
 
+---
+
+## 👤 Author
+- **Nama:** Willy Galuh
+- **Program:** Rakamin Academy x Kimia Farma Big Data Analytics Virtual Internship Program
+
+---
+
 ## 📌 Project Overview
 This project is part of the **Rakamin Academy x Kimia Farma Big Data Analytics Virtual Internship Program**. The goal is to evaluate Kimia Farma's business performance from 2020 to 2023 using Google BigQuery and Google Data Studio.
 
@@ -35,12 +43,6 @@ kf_product | detail produk & harga
 2. **Optimize Early-Year Strategy (Q1):** Prepare seasonal campaigns, health focused promotions, or operational efficiency initiatives for Q1 to balance out performance, which typically tends to be slower during this period compared to Q3–Q4.
 3. **Sustain Dominance in West Java & Develop High-Potential Regions:** Protect market share and ensure a smooth supply chain in West Java key hub for revenue and transactions while replicating the service practices of top-rated branches (such as those in Ambon, Balikpapan, and other leading cities) across lower-rated branches.
 4. **Continuous Monitoring via Dashboards:** Regularly utilize Looker Studio dashboards to track profit shifts across provinces, the impact of discounts on margins, and the performance of priority branches.
-
----
-
-## 👤 Author
-- **Nama:** Willy Galuh
-- **Program:** Rakamin Academy x Kimia Farma Big Data Analytics Virtual Internship Program
 
 - ---
 
