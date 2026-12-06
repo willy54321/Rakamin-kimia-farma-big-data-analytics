@@ -30,6 +30,16 @@ kf_product | detail produk & harga
 
 ---
 
+## 📈 Key Findings
+Total transactions: 672.46K across 2020–2023
+Total profit: Rp 91.2M
+Total revenue: Rp 321,2 M
+West Java province holds the top ranking in terms of revenue and number of transactions.
+Revenue peaked in 2022 and slightly declined in 2023
+79.9% of profit comes from products priced above Rp 500K
+
+---
+
 ## 📈 Summary
 1. **Centralized Data Consolidation:** Four source tables in BigQuery (kf_final_transaction, kf_inventory, kf_kantor_cabang, and kf_product) were integrated into an analysis table (tabel_analisa) using CTE and (LEFT JOIN) operations, incorporating tiered profit margin rules (10% - 30%) as well as calculations for (nett_sales) and (nett_profit).
 2. **Relatively Stable Revenue Trend:** Annual revenue has hovered between IDR 80.04 billion and IDR 80.58 billion (peaking in 2022, with a slight decline in 2023), following a quarterly pattern that tends to be stronger in the second half of the year (Q3 - Q4) compared to the beginning of the year (Q1).
@@ -44,9 +54,9 @@ kf_product | detail produk & harga
 3. **Sustain Dominance in West Java & Develop High-Potential Regions:** Protect market share and ensure a smooth supply chain in West Java key hub for revenue and transactions while replicating the service practices of top-rated branches (such as those in Ambon, Balikpapan, and other leading cities) across lower-rated branches.
 4. **Continuous Monitoring via Dashboards:** Regularly utilize Looker Studio dashboards to track profit shifts across provinces, the impact of discounts on margins, and the performance of priority branches.
 
-- ---
+---
 
 ## 🛠️ Tools
 - **Google BigQuery** : Data storage and SQL querying
-- **Google Looker Studio** : Interactive dashboard visualization
+- **Data Studio** : Interactive dashboard visualization
 - **GitHub** : Version control and project documentation
