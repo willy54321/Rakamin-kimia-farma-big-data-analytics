@@ -26,7 +26,7 @@ kf_product | detail produk & harga
 ---
 
 ## 📊 Dashboard
-🔗 [[Kimia Farma Performance Analytics Dashboard](https://lookerstudio.google.com/...](https://datastudio.google.com/reporting/ac943487-c6b0-4976-957a-1467e6eeba55)) 
+🔗 [[Kimia Farma Performance Analytics Dashboard](https://datastudio.google.com/reporting/ac943487-c6b0-4976-957a-1467e6eeba55)
 
 ---
 
