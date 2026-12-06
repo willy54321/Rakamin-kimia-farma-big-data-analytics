@@ -3,7 +3,7 @@
 ---
 
 ## 👤 Author
-- **Nama:** Willy Galuh
+- **Nama:** Willy Galuh P
 - **Program:** Rakamin Academy x Kimia Farma Big Data Analytics Virtual Internship Program
 
 ---
