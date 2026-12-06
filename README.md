@@ -31,7 +31,7 @@ kf_product | detail produk & harga
 ---
 
 ## 📈 Key Findings
-Total transactions: 672.46K across 2020–2023
+Total transactions: 672.5K across 2020–2023
 Total profit: Rp 91.2M
 Total revenue: Rp 321,2 M
 West Java province holds the top ranking in terms of revenue and number of transactions.
