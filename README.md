@@ -28,6 +28,9 @@ kf_product | detail produk & harga
 ## 📊 Dashboard
 🔗 [[Kimia Farma Performance Analytics Dashboard](https://datastudio.google.com/reporting/ac943487-c6b0-4976-957a-1467e6eeba55)
 
+## Link Video Presentasi
+🔗 https://drive.google.com/file/d/12A4NyB8HApNqpuzwBtZn11FqDJHyr_Pk/view?usp=sharing
+
 ---
 
 ## 📈 Key Findings
